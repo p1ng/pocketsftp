@@ -69,7 +69,3 @@ These are target-specific executables, not a single universal binary. Cross-plat
 - No disk quotas, upload size limits, idle-session timeouts, per-IP rate limits, atomic upload completion or comprehensive protocol/fuzz testing. Incomplete files may remain after disconnect. Eight connections max; authentication handshake deadline 15 seconds; three auth attempts per SSH connection.
 - Password and host fingerprint appear in terminal output; share the password privately and verify the host fingerprint independently. No persistent server credential files are written.
 - Default listen address is loopback only. No shell, forwarding, or service installation. No public exposure until a threat-model review and additional testing.
-
-## Suggested next steps
-
-Verify the build and tests on Linux, test with actual OpenSSH and GUI clients, add resource limits, then decide on public key authentication and platform-specific packaging.
